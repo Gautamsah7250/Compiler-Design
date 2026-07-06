@@ -1,0 +1,19 @@
+LAB 4: Syntax Analyzer for IF-ELSE Statements using Flex and Bison
+AIM:
+.To design a syntax analyzer that accepts valid if, if-else, and nested if-else statements.
+.To detect syntax errors in the provided statements.
+.To resolve the dangling-else problem using grammar precedence and associativity rules.
+.To parse statements interactively via the command line interface.
+
+Software Requirements
+.Flex
+.Bison
+.GCC
+.OS
+
+THEORY
+.Flex Component: Scans the input character stream and converts it into a sequence of tokens such as IF, ELSE, ID, RELOP, and NUM.
+.Bison Component: Utilizes a Context-Free Grammar (CFG) to parse the semantic tokens produced by Flex and structurally validate the execution block.
+.Dangling Else Resolution: The inherent ambiguity of the dangling else problem is gracefully resolved within Bison by declaring token precedence rules (%nonassoc) ensuring that an else aligns with the nearest open if.
+ 
+
