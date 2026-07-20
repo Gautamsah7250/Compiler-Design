@@ -1,0 +1,21 @@
+LAB:6-FIRST and FOLLOW Set Calculator in C
+
+THEORY
+This project is a C program that computes the FIRST and FOLLOW sets of a given context-free grammar (CFG). These sets are fundamental concepts in compiler design and are used for constructing LL(1) parsing tables.
+
+------ FIRST SETS ------
+FIRST(E) = { (, i }
+FIRST(X) = { +, e }
+FIRST(T) = { (, i }
+FIRST(Y) = { *, e }
+FIRST(F) = { (, i }
+
+------ FOLLOW SETS ------
+FOLLOW(E) = { $, ) }
+FOLLOW(X) = { $, ) }
+FOLLOW(T) = { +, $, ) }
+FOLLOW(Y) = { +, $, ) }
+FOLLOW(F) = { *, +, $, ) }
+
+CONCLUSION
+This program demonstrates a complete implementation of FIRST and FOLLOW set computation using C, helping students understand core parsing concepts effectively.
